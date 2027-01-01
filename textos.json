@@ -1,0 +1,82 @@
+{
+  "UI_LXBV_name": {
+    "EN": "LX Bandits Vehicles Split-Screen",
+    "ES": "LX Bandits Vehicles en pantalla dividida",
+    "RU": "LX Bandits Vehicles: разделённый экран"
+  },
+  "UI_LXBV_desc": {
+    "EN": "Everything for split-screen is always on. There is only one setting.",
+    "ES": "Lo de pantalla dividida está siempre encendido. Hay un solo ajuste.",
+    "RU": "Поддержка разделённого экрана всегда включена. Настройка всего одна."
+  },
+  "UI_LXBV_log": {
+    "EN": "Write everything bandits do to the log",
+    "ES": "Escribir en el registro todo lo que hacen los bandidos",
+    "RU": "Записывать все действия бандитов в журнал"
+  },
+  "UI_LXBV_log_tip": {
+    "EN": "Only for hunting bugs: it fills console.txt and costs performance. The world setting of Bandits Vehicles has to be on too.",
+    "ES": "Solo para buscar errores: llena console.txt y baja el rendimiento. También tiene que estar encendido el ajuste de Bandits Vehicles en la partida.",
+    "RU": "Только для поиска ошибок: заполняет console.txt и снижает производительность. Настройка Bandits Vehicles в мире тоже должна быть включена."
+  },
+  "UI_LXBV_no_java": {
+    "EN": "LX Bandits Vehicles: the Java part did not load. Cars will chase player 1 only. Accept it when ZombieBuddy asks, and restart the game.",
+    "ES": "LX Bandits Vehicles: no cargó la parte Java. Los autos van a perseguir bien solo al jugador 1. Aceptala cuando ZombieBuddy pregunte y reiniciá el juego.",
+    "RU": "LX Bandits Vehicles: часть на Java не загрузилась. Машины будут правильно преследовать только игрока 1. Разрешите её, когда спросит ZombieBuddy, и перезапустите игру."
+  },
+  "UI_LXBV_menu": {
+    "EN": "Motorized bandits (test)",
+    "ES": "Bandidos motorizados (prueba)",
+    "RU": "Бандиты на машинах (тест)"
+  },
+  "UI_LXBV_driveby": {
+    "EN": "Car that chases and shoots",
+    "ES": "Auto que persigue y dispara",
+    "RU": "Машина: погоня и стрельба"
+  },
+  "UI_LXBV_assault": {
+    "EN": "Car that arrives and attacks on foot",
+    "ES": "Auto que llega y ataca a pie",
+    "RU": "Машина: подъезд и атака пешком"
+  },
+  "UI_LXBV_vanilla_patrol": {
+    "EN": "Pickup that chases and shoots",
+    "ES": "Camioneta que persigue y dispara",
+    "RU": "Пикап: погоня и стрельба"
+  },
+  "UI_LXBV_stealth": {
+    "EN": "Patrol that has to spot you",
+    "ES": "Patrulla que tiene que descubrirte",
+    "RU": "Патруль, который должен вас заметить"
+  },
+  "UI_LXBV_highway": {
+    "EN": "Pursuit coming down the road",
+    "ES": "Persecución que llega por la ruta",
+    "RU": "Погоня по дороге"
+  },
+  "UI_LXBV_pick_ki5": {
+    "EN": "Choose a KI5 vehicle",
+    "ES": "Elegir un vehículo de KI5",
+    "RU": "Выбрать машину KI5"
+  },
+  "UI_LXBV_pick_vanilla": {
+    "EN": "Choose a game vehicle",
+    "ES": "Elegir un vehículo del juego",
+    "RU": "Выбрать машину из игры"
+  },
+  "UI_LXBV_clan": {
+    "EN": "Choose a clan",
+    "ES": "Elegir un clan",
+    "RU": "Выбрать клан"
+  },
+  "UI_LXBV_bailout": {
+    "EN": "Make every crew get out",
+    "ES": "Que se bajen todos",
+    "RU": "Высадить все экипажи"
+  },
+  "UI_LXBV_despawn": {
+    "EN": "Remove every test car",
+    "ES": "Sacar todos los autos de prueba",
+    "RU": "Убрать все тестовые машины"
+  }
+}

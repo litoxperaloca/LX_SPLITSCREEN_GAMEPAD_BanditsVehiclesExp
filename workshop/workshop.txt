@@ -1,0 +1,64 @@
+version=1
+id=
+title=LX Bandits Vehicles Split-Screen + Gamepad [B42]
+description=[h1]LX Bandits Vehicles Split-Screen + Gamepad[/h1]
+description=Splitscreen / split screen / local couch co-op and controller / gamepad patch for Bandits Vehicles, on Project Zomboid Build 42 (B42). 1 to 4 players, one PC.
+description=Bandits Vehicles is made for one player per PC. In split-screen, cars near the second player vanished, both were chased along one mixed-up route and shots were drawn on the wrong half.
+description=
+description=[h2]What it does[/h2]
+description=[list]
+description=[*][b]Everybody gets chased properly[/b] - Each player has their own route.
+description=[*][b]Cars near player 2 do not vanish[/b] - And they can come back near any player.
+description=[*][b]They do not dither[/b] - A crew sticks to whoever it is chasing unless somebody else is much closer.
+description=[*][b]They keep going if player 1 dies[/b] - The closest living player takes over.
+description=[*][b]Each player has their own wait between attacks[/b] - Together, one attack counts for both.
+description=[*][b]Shots on every screen[/b] - On your own part and with your own zoom. For all Bandits.
+description=[*][b]Test menu with a controller[/b] - In debug mode, the car appears ahead of you.
+description=[/list]
+description=[b]Early version:[/b] tested outside the game so far. If something fails, tell me what the car was doing and which player it was after. Online stays as in the original.
+description=[b]Requires:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3844209065]Bandits Vehicles[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3268487204]Bandits[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853]ZombieBuddy[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3831311369]LX Bandits Split[/url]. Load this one AFTER them.
+description=[b]!![/b] First launch: ZombieBuddy asks you to approve this mod's JAR. That is normal, tick remember so it stops asking.
+description=Nothing of Bandits Vehicles is redistributed: its files are read from your installed copy and patched in memory.
+description=[b]License:[/b] CC0 1.0 for this mod's code. [b]Full details:[/b] [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_BanditsVehiclesExp]GitHub[/url]
+description=
+description=[hr][/hr]
+description=[h2]Español[/h2]
+description=Parche de pantalla dividida (splitscreen, split screen, coop local) y mandos (controller, gamepad) para Bandits Vehicles, en Project Zomboid Build 42 (B42). De 1 a 4 jugadores, una PC.
+description=Bandits Vehicles está hecho para un jugador por PC. En pantalla dividida, los autos cerca del segundo desaparecían, a los dos los perseguían por una misma ruta mezclada y los disparos se dibujaban en la mitad equivocada.
+description=
+description=[h2]Qué hace[/h2]
+description=[list]
+description=[*][b]Persiguen bien a cualquiera[/b] - Cada jugador tiene su propia ruta.
+description=[*][b]Los autos cerca del jugador 2 no desaparecen[/b] - Y pueden volver cerca de cualquiera.
+description=[*][b]No dudan[/b] - Siguen a quien venían persiguiendo, salvo que otro esté mucho más cerca.
+description=[*][b]No se frenan si muere el jugador 1[/b] - Pasa a contar el vivo más cercano.
+description=[*][b]Cada jugador con su espera entre ataques[/b] - Juntos, un ataque cuenta para los dos.
+description=[*][b]Disparos en cada pantalla[/b] - En tu parte y con tu zoom. Para todos los Bandits.
+description=[*][b]Menú de pruebas con mando[/b] - En modo debug, el auto aparece adelante.
+description=[*][b]Opciones de la partida en español[/b]
+description=[/list]
+description=[b]Versión temprana:[/b] por ahora probada fuera del juego. Si algo falla, contame qué hacía el auto y a qué jugador seguía. En línea queda como el original.
+description=[b]Requiere:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3844209065]Bandits Vehicles[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3268487204]Bandits[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853]ZombieBuddy[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3831311369]LX Bandits Split[/url]. Cargá este DESPUÉS.
+description=[b]!![/b] La primera vez, ZombieBuddy te pide aprobar el JAR de este mod. Es normal: marcá recordar y no pregunta más.
+description=No se redistribuye nada de Bandits Vehicles: sus archivos se leen de tu copia instalada y se parchean en memoria.
+description=[b]Licencia:[/b] CC0 1.0 para el código de este mod. [b]Detalle completo:[/b] [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_BanditsVehiclesExp]GitHub[/url]
+description=
+description=[hr][/hr]
+description=[h2]Русский[/h2]
+description=Поддержка разделённого экрана (splitscreen, локальный кооп) для Bandits Vehicles в Project Zomboid Build 42 (B42). От 1 до 4 игроков.
+description=[list]
+description=[*][b]Преследуют любого игрока[/b] - У каждого свой маршрут.
+description=[*][b]Машины рядом с игроком 2 не пропадают[/b] - И могут вернуться к любому.
+description=[*][b]Не мечутся между целями[/b] - И не останавливаются, если погиб игрок 1.
+description=[*][b]Выстрелы на каждом экране[/b] - На своей части и со своим масштабом.
+description=[/list]
+description=[b]Ранняя версия:[/b] об ошибках пишите на GitHub.
+description=[b]Требует:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3844209065]Bandits Vehicles[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3268487204]Bandits[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853]ZombieBuddy[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3831311369]LX Bandits Split[/url]. Загружать ПОСЛЕ них. При первом запуске разрешите JAR в окне ZombieBuddy.
+description=[b]Подробности:[/b] [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_BanditsVehiclesExp]GitHub[/url]
+description=
+description=[hr][/hr]
+description=[b]If these mods made your co-op run work, you can buy me a coffee:[/b] [url=https://ko-fi.com/litoxperaloca]ko-fi.com/litoxperaloca[/url]
+description=
+description=[b]More LX mods for split-screen / Más mods LX / Ещё моды LX:[/b] [url=https://steamcommunity.com/id/litoxperaloca/myworkshopfiles/?appid=108600]Steam Workshop[/url]
+tags=Build 42;Multiplayer;Misc
+visibility=public

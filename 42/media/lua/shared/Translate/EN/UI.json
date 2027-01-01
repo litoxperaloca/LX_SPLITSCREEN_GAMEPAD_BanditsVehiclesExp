@@ -1,0 +1,18 @@
+{
+    "UI_LXBV_name": "LX Bandits Vehicles Split-Screen",
+    "UI_LXBV_desc": "Everything for split-screen is always on. There is only one setting.",
+    "UI_LXBV_log": "Write everything bandits do to the log",
+    "UI_LXBV_log_tip": "Only for hunting bugs: it fills console.txt and costs performance. The world setting of Bandits Vehicles has to be on too.",
+    "UI_LXBV_no_java": "LX Bandits Vehicles: the Java part did not load. Cars will chase player 1 only. Accept it when ZombieBuddy asks, and restart the game.",
+    "UI_LXBV_menu": "Motorized bandits (test)",
+    "UI_LXBV_driveby": "Car that chases and shoots",
+    "UI_LXBV_assault": "Car that arrives and attacks on foot",
+    "UI_LXBV_vanilla_patrol": "Pickup that chases and shoots",
+    "UI_LXBV_stealth": "Patrol that has to spot you",
+    "UI_LXBV_highway": "Pursuit coming down the road",
+    "UI_LXBV_pick_ki5": "Choose a KI5 vehicle",
+    "UI_LXBV_pick_vanilla": "Choose a game vehicle",
+    "UI_LXBV_clan": "Choose a clan",
+    "UI_LXBV_bailout": "Make every crew get out",
+    "UI_LXBV_despawn": "Remove every test car"
+}

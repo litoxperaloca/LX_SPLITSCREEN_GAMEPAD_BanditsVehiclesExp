@@ -1,0 +1,18 @@
+{
+    "UI_LXBV_name": "LX Bandits Vehicles en pantalla dividida",
+    "UI_LXBV_desc": "Lo de pantalla dividida está siempre encendido. Hay un solo ajuste.",
+    "UI_LXBV_log": "Escribir en el registro todo lo que hacen los bandidos",
+    "UI_LXBV_log_tip": "Solo para buscar errores: llena console.txt y baja el rendimiento. También tiene que estar encendido el ajuste de Bandits Vehicles en la partida.",
+    "UI_LXBV_no_java": "LX Bandits Vehicles: no cargó la parte Java. Los autos van a perseguir bien solo al jugador 1. Aceptala cuando ZombieBuddy pregunte y reiniciá el juego.",
+    "UI_LXBV_menu": "Bandidos motorizados (prueba)",
+    "UI_LXBV_driveby": "Auto que persigue y dispara",
+    "UI_LXBV_assault": "Auto que llega y ataca a pie",
+    "UI_LXBV_vanilla_patrol": "Camioneta que persigue y dispara",
+    "UI_LXBV_stealth": "Patrulla que tiene que descubrirte",
+    "UI_LXBV_highway": "Persecución que llega por la ruta",
+    "UI_LXBV_pick_ki5": "Elegir un vehículo de KI5",
+    "UI_LXBV_pick_vanilla": "Elegir un vehículo del juego",
+    "UI_LXBV_clan": "Elegir un clan",
+    "UI_LXBV_bailout": "Que se bajen todos",
+    "UI_LXBV_despawn": "Sacar todos los autos de prueba"
+}
